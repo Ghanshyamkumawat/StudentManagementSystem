@@ -3,11 +3,8 @@
 **Tech Stack:** Java 17 | JDBC | MySQL 8.x  
 **Type:** Fresher Portfolio Project  
 **Skills Demonstrated:** OOP, Design Patterns, JDBC, SQL (CRUD, JOINs, Aggregates, Transactions)
-
 ---
-
 ## Project Structure
-
 ```
 StudentManagementSystem/
 ├── src/
